@@ -1,6 +1,3 @@
-Defining Blocks using JSON
-========
-
 ```
 [
   {
